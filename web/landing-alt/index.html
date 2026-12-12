@@ -79,6 +79,7 @@
   .dark h2, .dark h3 { color: var(--cream); }
   .head { margin-bottom: 48px; }
   .head p { margin-top: 20px; }
+  #families .head { margin-bottom: 40px; }
   .dark .lead { color: var(--cream); }
 
   /* Hero: split, text left, the person right */
@@ -111,10 +112,10 @@
   .rows .more { margin-top: 28px; }
 
   /* Families: open tiles */
-  .tiles { row-gap: 40px; }
+  .tiles { row-gap: 32px; }
   .tile { grid-column: span 4; padding-top: 24px; border-top: 1.5px solid var(--ink); }
   .tile h3 { font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; min-height: 2.3em; }
-  .tile p { margin-top: 16px; max-width: 34ch; }
+  .tile p { margin-top: 12px; max-width: 34ch; }
 
   /* The first visit: the one moment. The bars play in order and Rest takes longest. */
   .steps { display: grid; grid-template-columns: 1.15fr 1.15fr 0.95fr 2.1fr 0.95fr; gap: 16px; }
@@ -137,6 +138,19 @@
   .place .links { margin-top: 20px; display: grid; justify-items: start; gap: 4px; }
   .map { grid-column: 7 / span 6; height: min(588px, 100svh - var(--padt) - var(--padb) - 150px); min-height: 360px; border-radius: 12px; overflow: hidden; background: var(--tint); }
   .map iframe { display: block; width: 100%; height: 100%; border: 0; filter: saturate(0.8); }
+
+  .quotes { margin-top: 24px; row-gap: 24px; }
+  .quote { grid-column: span 6; margin: 0; padding-top: 16px; border-top: 1px solid var(--rule); }
+  .quote blockquote { margin: 0; }
+  .quote blockquote p { font: italic 400 20px/1.4 var(--serif); color: var(--ink); max-width: 34ch; }
+  .quote figcaption { margin-top: 12px; font-size: 15px; }
+  .contact { margin: 24px 0 0; display: grid; gap: 4px; }
+  .contact div { display: grid; grid-template-columns: 4.5em 1fr; gap: 12px; align-items: baseline; }
+  .contact dt { font: 500 13px/1.3 var(--sans); color: var(--text); }
+  .contact dd { margin: 0; }
+  .contact a { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal); font-weight: 500; text-decoration: none; overflow-wrap: anywhere; }
+  .contact a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .pay { margin-top: 16px; max-width: 46ch; }
 
   /* Close and footer: one section */
   .closing { min-height: 100svh; padding: var(--padt) 0 calc(40px + var(--bar)); display: flex; }
@@ -161,6 +175,7 @@
     .rows { margin-top: 40px; }
     .tile { grid-column: span 6; }
     .tile h3 { min-height: 0; }
+    .quote { grid-column: 1 / -1; }
     .steps { grid-template-columns: 1fr; gap: 0; }
     .step { padding: 0 0 30px 30px; }
     .step:last-child { padding-bottom: 0; }
@@ -270,12 +285,16 @@
     <div class="wrap">
       <div class="head">
         <h2 id="families-h">Care for children, pregnancy and the whole family</h2>
-        <p class="lead">Dr. Wilson works with people of every age. Some of his favorite visits are with his youngest patients.</p>
+        <p class="lead">Dr. Wilson holds a Doctor of Chiropractic (D.C.) and has specialized training in caring for children and for pregnant and postpartum patients.</p>
       </div>
       <div class="grid tiles">
         <div class="tile"><h3>Children</h3><p>Dr. Wilson loves working with kids. In his experience, addressing these patterns early in life can set a child on a better path as they grow.</p></div>
         <div class="tile"><h3>Pregnant and postpartum parents</h3><p>Your body changes quickly during pregnancy and after birth. Care is gentle and adapted to where you are right now.</p></div>
         <div class="tile"><h3>Everyone else at home</h3><p>Parents, grandparents and anyone who wants care that takes its time.</p></div>
+      </div>
+      <div class="grid quotes">
+        <figure class="quote"><blockquote><p>&ldquo;Dr. Wilson is wonderful with kids and lets them &lsquo;help&rsquo; as much as possible with toy doctor instruments. He gives them little jobs and they love it!&rdquo;</p></blockquote><figcaption>Britney, mother of two</figcaption></figure>
+        <figure class="quote"><blockquote><p>&ldquo;I feel very comfortable here. The doctor does an amazing job and takes his time with you. I&rsquo;ve had a great experience here, especially with being pregnant.&rdquo;</p></blockquote><figcaption>Katie, expecting mother</figcaption></figure>
       </div>
     </div>
   </section>
@@ -287,7 +306,7 @@
         <p class="lead">The 15 to 20 minutes of rest in the middle are part of the care.</p>
       </div>
       <ol class="steps" role="list">
-        <li class="step"><h3>Talk</h3><p>Start with a call or come in. Share what is going on and ask anything you like.</p></li>
+        <li class="step"><h3>Talk</h3><p>Start with a $30 virtual consultation, or come in. Share what is going on and ask anything you like.</p></li>
         <li class="step"><h3>Look</h3><p>Dr. Wilson checks posture, movement and how your body responds.</p></li>
         <li class="step"><h3>Reset</h3><p>A gentle, specific adjustment at the top of the neck.</p></li>
         <li class="step step-rest"><h3>Rest</h3><p>15 to 20 uninterrupted minutes for your body to take in the change.</p></li>
@@ -304,6 +323,11 @@
         <div class="text">
           <address>1107 7th St<br>Oregon City, OR 97045</address>
           <p class="lead">Visits are by appointment only.</p>
+          <dl class="contact">
+            <div><dt>Phone</dt><dd><a href="tel:+15032727689">(503) 272-7689</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:jared.wilson@restandresetchiro.com">jared.wilson@restandresetchiro.com</a></dd></div>
+          </dl>
+          <p class="pay">Rest &amp; Reset is a direct-pay clinic, with no insurance billing and clear prices up front. Dr. Wilson can provide a superbill if your plan has out-of-network coverage.</p>
           <p class="links">
             <a class="link" href="https://www.google.com/maps/place/Rest+and+Reset/@45.3542209,-122.6002956,17z/data=!4m6!3m5!1s0x5495715a30a1061b:0x6e0878263dc0240d!8m2!3d45.3542209!4d-122.6002956!16s%2Fg%2F11n3l1yyj5">Get directions<svg class="ar" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.65 17.35 L17.1 6.9"/><path d="M8.14 6.65 L16.35 6.65 Q17.35 6.65 17.35 7.65 L17.35 15.86"/></svg></a>
           </p>
@@ -319,8 +343,8 @@
 <footer class="closing dark" aria-labelledby="close-h">
   <div class="wrap">
     <div>
-      <h2 id="close-h">Start with a short call or a first visit</h2>
-      <p class="lead">Both are booked on the same page. Pick whichever feels easier.</p>
+      <h2 id="close-h">Start with a consultation or a first visit</h2>
+      <p class="lead">A $30 virtual consultation and a first visit are booked on the same page. Pick whichever feels easier.</p>
       <a class="btn btn-xl" id="close-cta" href="https://restandresetchiro.janeapp.com/">Schedule a call or visit<svg class="ar" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6.65 17.35 L17.1 6.9"/><path d="M8.14 6.65 L16.35 6.65 Q17.35 6.65 17.35 7.65 L17.35 15.86"/></svg></a>
     </div>
     <div class="foot">
