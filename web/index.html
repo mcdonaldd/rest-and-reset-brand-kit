@@ -12,6 +12,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Piazzolla:wght@500;600&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/brand.css">
 <style>
+  .landing-links { max-width: 1180px; margin: 0 auto; padding: 32px 32px 0; }
+  .landing-links-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--teal); border-radius: 4px; padding: 16px 20px; }
+  .landing-links-card h2 { font-family: 'Lora', serif; font-weight: 600; font-size: 17px; color: var(--heading); margin: 0 0 4px; }
+  .landing-links-card p { font-size: 14px; color: var(--body); line-height: 1.5; margin: 0; max-width: 560px; }
+  .landing-links-card ul { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: 0; padding: 0; }
+  .landing-links-card a { display: inline-flex; align-items: center; min-height: 44px; background: var(--teal); color: var(--cream); text-decoration: none; font-weight: 600; font-size: 14px; padding: 0 18px; border-radius: 999px; white-space: nowrap; }
+  .landing-links-card a:hover { background: var(--ink); }
+  .landing-links-card a:focus-visible { outline: 2px solid var(--clay); outline-offset: 3px; }
+  @media (max-width: 600px) { .landing-links { padding: 24px 16px 0; } .landing-links-card ul, .landing-links-card li { width: 100%; } .landing-links-card a { justify-content: center; width: 100%; } }
   .wrap { max-width: 1180px; margin: 0 auto; padding: 56px 32px 96px; }
   .intro { font-size: 14px; color: var(--body); max-width: 680px; line-height: 1.6; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 16px 18px; margin: 0 0 28px; }
   .intro strong { color: var(--heading); }
@@ -250,6 +259,18 @@
 </div>
 
 <main>
+<section class="landing-links" aria-labelledby="landing-links-h">
+  <div class="landing-links-card">
+    <div>
+      <h2 id="landing-links-h">Two landing page drafts to review</h2>
+      <p>Both use the Held Vertebra logo, the real address and the online booking link. Pick the one you like better.</p>
+    </div>
+    <ul role="list">
+      <li><a href="/landing">Version A: teal</a></li>
+      <li><a href="/landing-alt">Version B: light</a></li>
+    </ul>
+  </div>
+</section>
 <div class="wrap" id="v1-view">
   <header>
     <p class="intro">
