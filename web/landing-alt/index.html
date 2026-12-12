@@ -38,7 +38,7 @@
   a { color: inherit; }
   :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
   .dark :focus-visible { outline-color: var(--gold); }
-  .wrap { width: min(100% - 2 * var(--gut), 1280px); margin-inline: auto; }
+  .wrap { max-width: calc(1280px + 2 * var(--gut)); margin-left: auto; margin-right: auto; padding-left: var(--gut); padding-right: var(--gut); }
   .grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start; }
   .lead { font-size: 20px; line-height: 1.5; color: var(--ink); max-width: 42ch; }
   .skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--ink); color: var(--g-main); padding: 10px 16px; border-radius: 8px; }
@@ -49,7 +49,7 @@
   .lockup { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; }
   .lockup .mark { width: 44px; height: auto; }
   .lockup-word { display: block; font: 600 18px/1 var(--serif); letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal); white-space: nowrap; }
-  .lockup-sub { display: block; margin-top: 6px; font: 500 10px/1 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); white-space: nowrap; }
+  .lockup-sub { display: block; margin-top: 6px; font: 500 11px/1 var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--teal); white-space: nowrap; }
   .dark .lockup-word, .dark .lockup-sub { color: var(--cream); }
 
   /* One button, one link look */
@@ -209,6 +209,11 @@
     .actionbar { display: block; position: fixed; z-index: 10; inset: auto 0 0 0; padding: 12px 24px calc(12px + env(safe-area-inset-bottom)); background: var(--g-main); border-top: 1px solid var(--rule); visibility: hidden; transform: translateY(102%); transition: transform 0.4s var(--ease), visibility 0s linear 0.4s; }
     .actionbar.show { visibility: visible; transform: none; transition: transform 0.4s var(--ease), visibility 0s; }
     .actionbar .btn { width: 100%; }
+  }
+  @media (max-width: 359px) {
+    :root { --gut: 16px; }
+    .lockup .mark { width: 32px; }
+    .lockup-sub { letter-spacing: 0.03em; }
   }
   @media (prefers-reduced-motion: reduce) {
     .btn, .ar, .link, .nav li a, .actionbar, .actionbar.show { transition: none; }
