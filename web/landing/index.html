@@ -6,6 +6,9 @@
 <title>Rest &amp; Reset | Upper Cervical Chiropractic Care in Oregon City</title>
 <meta name="description" content="Gentle upper cervical chiropractic care with Dr. Jared Wilson in Oregon City, Oregon. Welcoming to children, pregnant and postpartum patients, and the whole family.">
 <meta name="robots" content="noindex">
+<meta property="og:title" content="Rest &amp; Reset | Upper Cervical Chiropractic Care in Oregon City">
+<meta property="og:description" content="Gentle upper cervical chiropractic care with Dr. Jared Wilson in Oregon City, Oregon.">
+<meta property="og:type" content="website">
 <meta name="theme-color" content="#1F4A48">
 <link rel="icon" href="/landing/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,6 +26,8 @@
     --mustard: #CF9B22;
     --gold: #E6B34A;
     --body: #2A4443;
+    --cream-hi: #F4ECDD;
+    --ph-line: #8A6410;
     --rule: rgba(21, 46, 45, 0.18);
     --serif: 'Lora', Georgia, serif;
     --sans: 'Archivo', system-ui, sans-serif;
@@ -35,6 +40,7 @@
   html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--paper); color: var(--body); font-family: var(--sans); font-size: 18px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
   ::selection { background: var(--tint); color: var(--ink); }
+  .on-teal ::selection { background: var(--gold); color: var(--ink); }
   img, svg { display: block; max-width: 100%; }
   h1, h2, h3, p, dl, dd, ol, ul, blockquote, figure { margin: 0; padding: 0; }
   ol, ul { list-style: none; }
@@ -68,16 +74,18 @@
   .btn:hover { background: var(--teal-deep); }
   .btn:active { transform: scale(0.97); transition-duration: 0.12s; }
   .on-teal .btn { background: var(--cream); color: var(--ink); }
-  .on-teal .btn:hover { background: #F4ECDD; }
+  .on-teal .btn:hover { background: var(--cream-hi); }
 
   /* Unconfirmed content, visible on purpose so nothing ships by accident. */
-  .ph { font-family: var(--sans); font-style: normal; font-weight: 600; font-size: 0.8em; letter-spacing: 0.03em; line-height: 1.5; color: var(--ink); background: rgba(207, 155, 34, 0.2); outline: 1.5px dashed #8A6410; outline-offset: -1px; border-radius: 4px; padding: 2px 7px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .ph { font-family: var(--sans); font-style: normal; font-weight: 600; font-size: 0.8em; letter-spacing: 0.03em; line-height: 1.5; color: var(--ink); background: rgba(207, 155, 34, 0.2); outline: 1.5px dashed var(--ph-line); outline-offset: -1px; border-radius: 4px; padding: 2px 7px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
   .on-teal .ph { color: var(--cream); background: rgba(230, 179, 74, 0.16); outline-color: var(--gold); }
 
   /* Hero */
-  .hero { background: var(--teal); color: var(--cream); }
+  .hero { background: var(--teal); color: var(--cream); display: flex; flex-direction: column; min-height: min(100svh, 1000px); }
+  .hero > .wrap { width: 100%; }
+  .hero-grid { flex: 1; }
   .top { padding-top: clamp(24px, 3.4vw, 40px); }
-  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: center; gap: clamp(40px, 7vw, 112px); padding-block: clamp(48px, 6.5vw, 88px) clamp(64px, 8vw, 112px); }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); align-items: center; gap: clamp(40px, 7vw, 112px); padding-top: clamp(48px, 6.5vw, 88px); padding-bottom: clamp(64px, 8vw, 112px); }
   .hero h1 { color: var(--cream); font-size: clamp(2.5rem, 5vw, 4.25rem); line-height: 1.04; letter-spacing: -0.022em; }
   .hero h1 span { display: block; }
   .hero .lede { margin-top: clamp(22px, 2.4vw, 32px); color: var(--cream); max-width: 34em; }
@@ -106,8 +114,8 @@
   .prose p + p { margin-top: 1.1em; }
   .what .prose { margin-top: clamp(24px, 3vw, 36px); }
   .looks { border-top: 1.5px solid var(--ink); margin-top: 12px; }
-  .looks h3 { font-family: var(--sans); font-weight: 600; font-size: 15px; letter-spacing: 0.01em; color: var(--body); padding-block: 14px; }
-  .looks li { display: grid; grid-template-columns: 7.5em 1fr; gap: 16px; align-items: baseline; padding-block: 18px; border-top: 1px solid var(--rule); }
+  .looks h3 { font-family: var(--sans); font-weight: 600; font-size: 15px; letter-spacing: 0.01em; color: var(--body); padding-top: 14px; padding-bottom: 14px; }
+  .looks li { display: grid; grid-template-columns: 7.5em 1fr; gap: 16px; align-items: baseline; padding-top: 18px; padding-bottom: 18px; border-top: 1px solid var(--rule); }
   .looks strong { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; line-height: 1.2; color: var(--ink); }
   .looks span { font-size: 16px; line-height: 1.5; }
 
@@ -115,7 +123,7 @@
   .who { background: var(--cream); }
   .who-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 80px); align-items: end; }
   .who-rows { margin-top: clamp(40px, 5vw, 72px); border-bottom: 1px solid var(--rule); }
-  .who-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 5vw, 80px); align-items: baseline; padding-block: clamp(28px, 3.4vw, 44px); border-top: 1px solid var(--rule); }
+  .who-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 5vw, 80px); align-items: baseline; padding-top: clamp(28px, 3.4vw, 44px); padding-bottom: clamp(28px, 3.4vw, 44px); border-top: 1px solid var(--rule); }
   .who-row h3 { font-size: clamp(1.625rem, 2.6vw, 2.25rem); line-height: 1.12; letter-spacing: -0.01em; }
   .who-row:first-child h3 { font-size: clamp(2.25rem, 4.6vw, 3.75rem); line-height: 1.02; letter-spacing: -0.02em; color: var(--teal); }
   .who-row p + p { margin-top: 0.9em; }
@@ -151,27 +159,29 @@
   .doc-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(40px, 7vw, 112px); align-items: center; }
   .doc-photo img { width: 100%; height: auto; aspect-ratio: 5 / 6; object-fit: cover; object-position: center 75%; border-radius: 16px; background: var(--cream); }
   .doc .prose { margin-top: clamp(24px, 3vw, 36px); }
-  .after { margin-top: clamp(56px, 7vw, 96px); display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(40px, 7vw, 112px); align-items: start; }
-  .name-note { background: var(--cream); border-radius: 16px; padding: clamp(28px, 3vw, 36px); }
-  .name-note .mark { width: 56px; height: auto; margin-bottom: 20px; }
-  .name-note h3 { font-size: 1.5rem; line-height: 1.2; }
-  .name-note p { margin-top: 10px; font-size: 16px; line-height: 1.55; }
-  .quote { padding-top: 24px; border-top: 1.5px solid var(--ink); }
-  .quote h3 { font-family: var(--sans); font-weight: 600; font-size: 15px; color: var(--body); margin-bottom: 20px; }
+  .after { margin-top: clamp(56px, 7vw, 96px); padding-top: 24px; border-top: 1.5px solid var(--ink); display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(20px, 7vw, 112px); align-items: start; }
+  .after h3 { font-family: var(--sans); font-weight: 600; font-size: 15px; line-height: 1.4; color: var(--body); }
+  .reviews { margin-top: 10px; font-size: 16px; line-height: 1.7; max-width: 30ch; }
+  .reviews a { font-weight: 600; color: var(--teal); text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1.5px no-repeat; padding-top: 10px; padding-bottom: 3px; transition: background-size 0.4s var(--ease); }
+  .reviews a:hover { background-size: 0 1.5px; background-position: 100% 100%; }
   .quote blockquote p { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.5rem, 2.6vw, 2.125rem); line-height: 1.3; color: var(--ink); }
   .quote figcaption { margin-top: 18px; font-size: 16px; }
 
   /* Location */
   .place { background: var(--cream); }
   .place-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(40px, 7vw, 112px); align-items: start; }
-  .place-side { display: grid; }
   .place address { margin-top: clamp(20px, 2.4vw, 28px); font-family: var(--serif); font-style: normal; font-weight: 500; font-size: clamp(1.75rem, 3.2vw, 2.5rem); line-height: 1.15; letter-spacing: -0.01em; color: var(--teal); }
-  .place .dir { display: inline-block; margin-top: 22px; font-weight: 600; font-size: 16px; color: var(--teal); text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1.5px no-repeat; padding-bottom: 3px; transition: background-size 0.4s var(--ease); }
+  .place .dir { display: inline-block; margin-top: 10px; padding-top: 14px; min-height: 44px; font-weight: 600; font-size: 16px; color: var(--teal); text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1.5px no-repeat; padding-bottom: 3px; transition: background-size 0.4s var(--ease); }
   .place .dir:hover { background-size: 0 1.5px; background-position: 100% 100%; }
-  .room { margin-top: clamp(32px, 4vw, 48px); aspect-ratio: 16 / 9; border-radius: 16px; outline: 1.5px dashed #8A6410; outline-offset: -1px; background: rgba(207, 155, 34, 0.12); display: grid; place-items: center; padding: 20px; text-align: center; }
+  .map { margin-top: clamp(40px, 5vw, 72px); aspect-ratio: 21 / 9; border-radius: 16px; overflow: hidden; background: var(--tint); }
+  .map iframe { display: block; width: 100%; height: 100%; border: 0; filter: saturate(0.8); }
   .facts { border-top: 1.5px solid var(--ink); }
-  .facts div { display: grid; grid-template-columns: 7.5em 1fr; gap: 16px; align-items: baseline; padding-block: 18px; border-bottom: 1px solid var(--rule); }
-  .facts dt { font-weight: 600; font-size: 15px; color: var(--ink); }
+  .facts div { display: grid; grid-template-columns: 9em 1fr; gap: 16px; align-items: center; padding-top: 18px; padding-bottom: 18px; border-bottom: 1px solid var(--rule); }
+  .facts dt { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; color: var(--ink); }
+  .ic { flex: none; width: 20px; height: 20px; }
+  .facts .ic { color: var(--teal); }
+  a .ic { display: inline-block; vertical-align: -0.22em; margin-left: 4px; width: 18px; height: 18px; transition: transform 0.35s var(--ease); }
+  a:hover .ic { transform: translate(2px, -2px); }
   .facts dd { font-size: 17px; }
 
   /* Close */
@@ -200,7 +210,7 @@
   /* The action stays in reach once the hero button has scrolled away. */
   .reach { position: fixed; z-index: 50; left: 0; right: 0; top: 0; background: var(--paper); border-bottom: 1px solid var(--rule); visibility: hidden; transform: translateY(-102%); transition: transform 0.45s var(--ease), visibility 0s linear 0.45s; }
   .reach.show { visibility: visible; transform: none; transition: transform 0.45s var(--ease), visibility 0s; }
-  .reach .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 10px; }
+  .reach .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 10px; padding-bottom: 10px; }
   .reach .lockup { gap: 12px; }
   .reach .lockup .mark { width: 40px; }
   .reach .lockup-word { font-size: 17px; }
@@ -226,6 +236,8 @@
     .hero h1 span { white-space: normal; }
     .hero-mark { display: none; }
     .doc-photo { max-width: 340px; }
+    .map { aspect-ratio: 1 / 1; }
+    .reviews { max-width: none; }
     .hero-grid { gap: 44px; }
     .who-row { gap: 12px; }
     .reach { top: auto; bottom: 0; border-bottom: 0; border-top: 1px solid var(--rule); transform: translateY(102%); padding-bottom: env(safe-area-inset-bottom); }
@@ -241,12 +253,18 @@
     .top .lockup-sub { font-size: 10px; letter-spacing: 0.08em; }
     .btn { width: 100%; }
     .looks li { grid-template-columns: 1fr; gap: 4px; }
-    .facts div { grid-template-columns: 6em 1fr; }
+    .facts div { grid-template-columns: 8.2em 1fr; gap: 10px; }
+  }
+
+  @media print {
+    .reach, .map, .skip { display: none; }
+    .hero, .close, .foot { background: none; color: var(--ink); }
+    .band { padding-top: 32px; padding-bottom: 32px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .btn, .reach, .reach.show, .place .dir { transition: none; }
+    .btn, .reach, .reach.show, .place .dir, .reviews a, a .ic { transition: none; }
     .rise .m-dot, .rise.risen .m-dot { transform: none; transition: none; }
     .rise .m-arc, .rise.risen .m-arc { opacity: 1; transition: none; }
   }
@@ -288,7 +306,7 @@
       <a class="btn" id="hero-cta" href="https://restandresetchiro.janeapp.com/">Schedule a call or visit</a>
       <div class="byline">
         <span class="face"><img src="/assets/dr-wilson.webp" width="900" height="1125" alt="Dr. Jared Wilson, smiling"></span>
-        <p><strong>Dr. Jared Wilson</strong>By appointment at 1107 7th St, Oregon City. Booking opens on our scheduling page.</p>
+        <p><strong>Dr. Jared Wilson</strong>By appointment at 1107 7th St, Oregon City. The button opens our online booking page.</p>
       </div>
     </div>
     <svg class="mark hero-mark" viewBox="0 0 130 129" width="130" height="129" aria-hidden="true">
@@ -314,7 +332,7 @@
       </div>
       <div class="looks">
         <h3 id="looks-h">What Dr. Wilson looks at</h3>
-        <ul aria-labelledby="looks-h">
+        <ul role="list" aria-labelledby="looks-h">
           <li><strong>Posture</strong><span>How you hold yourself when you are still.</span></li>
           <li><strong>Movement</strong><span>How you move, and where your body works around something.</span></li>
           <li><strong>Response</strong><span>How your body reacts to what it takes in.</span></li>
@@ -359,7 +377,7 @@
     <div class="wrap">
       <h2 id="visit-h">What a first visit looks like.</h2>
       <p class="lede">Visits are unhurried by design. The quiet stretch in the middle is part of the care.</p>
-      <ol class="steps">
+      <ol class="steps" role="list">
         <li class="step">
           <h3>Talk</h3>
           <p>Start with a call or come in. Share what is going on and ask anything you like.</p>
@@ -373,7 +391,7 @@
           <p>A gentle, specific adjustment at the top of the neck.</p>
         </li>
         <li class="step step-rest">
-          <svg class="hold" viewBox="0 0 68 40" width="68" height="40" aria-hidden="true"><path d="M4 36a30 30 0 0 1 60 0" fill="none" stroke="#1F4A48" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="31" r="5" fill="#CF9B22"/></svg>
+          <svg class="hold" viewBox="0 0 68 40" width="68" height="40" aria-hidden="true"><path d="M4 36a30 30 0 0 1 60 0" fill="none" stroke="var(--teal)" stroke-width="4" stroke-linecap="round"/><circle cx="34" cy="31" r="5" fill="var(--mustard)"/></svg>
           <h3>Rest</h3>
           <p>15 to 20 uninterrupted minutes for your body to take in the change.</p>
         </li>
@@ -393,7 +411,7 @@
     <div class="wrap">
       <div class="doc-grid">
         <figure class="doc-photo">
-          <img src="/assets/dr-wilson.webp" width="900" height="1125" loading="lazy" alt="Dr. Jared Wilson in a cream polo shirt, smiling, standing in a sunlit field">
+          <img src="/assets/dr-wilson.webp" width="900" height="1125" loading="lazy" decoding="async" alt="Dr. Jared Wilson in a cream polo shirt, smiling, standing in a sunlit field">
         </figure>
         <div>
           <h2 id="doc-h">Meet Dr. Jared Wilson.</h2>
@@ -406,13 +424,11 @@
         </div>
       </div>
       <div class="after">
-        <aside class="name-note" aria-labelledby="name-h">
-          <svg class="mark one-color" viewBox="0 0 130 129" width="130" height="129" aria-hidden="true"><use href="#held-vertebra"/></svg>
-          <h3 id="name-h">Where the name comes from</h3>
-          <p>In written music, a rest is a silence. A fermata above it tells the player to hold. The Rest &amp; Reset mark places that hold over a vertebra.</p>
-        </aside>
-        <figure class="quote">
-          <h3>From a patient</h3>
+        <div>
+          <h3 id="quote-h">From a patient</h3>
+          <p class="reviews">Read more from patients on <a href="https://www.google.com/maps/place/Rest+and+Reset/@45.3542209,-122.6002956,17z/data=!4m6!3m5!1s0x5495715a30a1061b:0x6e0878263dc0240d!8m2!3d45.3542209!4d-122.6002956!16s%2Fg%2F11n3l1yyj5">Google<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.65 17.35 L17.1 6.9"/><path d="M8.14 6.65 L16.35 6.65 Q17.35 6.65 17.35 7.65 L17.35 15.86"/></svg></a> <span class="ph">[YELP PAGE LINK]</span></p>
+        </div>
+        <figure class="quote" aria-labelledby="quote-h">
           <blockquote><p><span class="ph">[TESTIMONIAL FROM A REAL PATIENT]</span></p></blockquote>
           <figcaption><span class="ph">[PATIENT NAME, USED WITH PERMISSION]</span></figcaption>
         </figure>
@@ -421,20 +437,24 @@
   </section>
 
   <section class="band place" aria-labelledby="place-h">
-    <div class="wrap place-grid">
-      <div>
-        <h2 id="place-h">Find us in Oregon City.</h2>
-        <address>1107 7th St<br>Oregon City, OR 97045</address>
-        <a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=1107+7th+St%2C+Oregon+City%2C+OR+97045">Get directions</a>
-        <div class="room"><span class="ph">[PHOTO OF THE OFFICE OR TREATMENT ROOM]</span></div>
+    <div class="wrap">
+      <div class="place-grid">
+        <div>
+          <h2 id="place-h">Find us in Oregon City.</h2>
+          <address>1107 7th St<br>Oregon City, OR 97045</address>
+          <a class="dir" href="https://www.google.com/maps/place/Rest+and+Reset/@45.3542209,-122.6002956,17z/data=!4m6!3m5!1s0x5495715a30a1061b:0x6e0878263dc0240d!8m2!3d45.3542209!4d-122.6002956!16s%2Fg%2F11n3l1yyj5">Get directions<svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.65 17.35 L17.1 6.9"/><path d="M8.14 6.65 L16.35 6.65 Q17.35 6.65 17.35 7.65 L17.35 15.86"/></svg></a>
+        </div>
+        <dl class="facts">
+          <div><dt><svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.82 6.78 Q2.82 4.78 4.82 4.78 L19.18 4.78 Q21.18 4.78 21.18 6.78 L21.18 19.95 Q21.18 21.95 19.18 21.95 L4.82 21.95 Q2.82 21.95 2.82 19.95 Z"/><path d="M6.6 8.88 L 17.4 8.88 M7.68 2.62 L 7.68 4.78 M16.32 2.62 L 16.32 4.78"/></svg>Visits</dt><dd>By appointment only</dd></div>
+          <div><dt><svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.72"/><path d="M12 6.38 L12 11 Q12 12 12.87 12.5 L15.78 14.16"/></svg>Hours</dt><dd><span class="ph">[HOURS]</span></dd></div>
+          <div><dt><svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.07 16.46 L21.07 19.18 A1.81 1.81 0 0 1 19.1 21 A17.95 17.95 0 0 1 11.27 18.21 A17.69 17.69 0 0 1 5.82 12.77 A17.95 17.95 0 0 1 3.04 4.9 A1.81 1.81 0 0 1 4.84 2.93 L7.56 2.93 A1.81 1.81 0 0 1 9.38 4.48 A11.65 11.65 0 0 0 10.01 7.03 A1.81 1.81 0 0 1 9.6 8.94 L8.46 10.1 A14.52 14.52 0 0 0 13.9 15.54 L15.06 14.39 A1.81 1.81 0 0 1 16.97 13.98 A11.65 11.65 0 0 0 19.52 14.61 A1.81 1.81 0 0 1 21.07 16.46 Z"/></svg>Phone</dt><dd><span class="ph">[PHONE]</span></dd></div>
+          <div><dt><svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.28 6.98 Q2.28 4.98 4.28 4.98 L19.72 4.98 Q21.72 4.98 21.72 6.98 L21.72 17.02 Q21.72 19.02 19.72 19.02 L4.28 19.02 Q2.28 19.02 2.28 17.02 Z"/><path d="M3.36 6.38 L10.37 11.38 Q12 12.54 13.63 11.38 L20.64 6.38"/></svg>Email</dt><dd><span class="ph">[EMAIL]</span></dd></div>
+          <div><dt><svg class="ic" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.98 4.82 Q4.98 2.82 6.98 2.82 L17.02 2.82 Q19.02 2.82 19.02 4.82 L19.02 19.18 Q19.02 21.18 17.02 21.18 L6.98 21.18 Q4.98 21.18 4.98 19.18 Z"/><path d="M14.7 12 L 14.71 12"/><path d="M2.28 21.18  L6.1 21.05 M17.9 21.05 L 21.72 21.18"/></svg>Getting in</dt><dd><span class="ph">[PARKING AND ENTRANCE NOTES]</span></dd></div>
+        </dl>
       </div>
-      <dl class="facts">
-        <div><dt>Visits</dt><dd>By appointment only</dd></div>
-        <div><dt>Hours</dt><dd><span class="ph">[HOURS]</span></dd></div>
-        <div><dt>Phone</dt><dd><span class="ph">[PHONE]</span></dd></div>
-        <div><dt>Email</dt><dd><span class="ph">[EMAIL]</span></dd></div>
-        <div><dt>Getting in</dt><dd><span class="ph">[PARKING AND ENTRANCE NOTES]</span></dd></div>
-      </dl>
+      <div class="map">
+        <iframe title="Map showing Rest &amp; Reset at 1107 7th St, Oregon City" src="https://www.google.com/maps?q=Rest+and+Reset%2C+1107+7th+St%2C+Oregon+City%2C+OR+97045&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
     </div>
   </section>
 
