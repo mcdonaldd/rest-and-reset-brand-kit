@@ -1,4 +1,4 @@
-Rest & Reset final logo: Held Vertebra
+Rest & Reset logo, latest iteration: Held Vertebra
 Jared's pick from the V3 round, redrawn from his December mark-up over the printed mark.
 All marks sit in a 200 x 200 frame, matching the earlier kit files.
   mark-color.svg             teal with a mustard dot, for light backgrounds
